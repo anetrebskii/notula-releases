@@ -1,14 +1,14 @@
-version: 1.39.0
+version: 1.40.0
 files:
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-Windows.exe
-    sha512: xVuRAkjRO1uupMnfrDD3UbUAH0h1sJr11ZP43z9DAnjgDSPUlo8EuN9TzaQ6ps/kWuaZvvP9KqpQIF9U1gcfvA==
-    size: 206441179
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-Windows-x64.exe
-    sha512: 5ht19zR8wfnWwQ6CP+ODRsMFP0liFIzdm27WUJe0oGIKERnwnbbYEUG9q6Mhu0FCi+q8Axh84VVkCDXhXGhCZw==
-    size: 107237386
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-Windows-arm64.exe
-    sha512: GCKqVDkauXaYQ5S3p7m7GnL9xaD+4A2s+4Anlw2e99WEDa1N5A3R83GjMgh0UTIWe8Ob+zLmlcQVY9iE/iPpxA==
-    size: 99822342
-path: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-Windows.exe
-sha512: xVuRAkjRO1uupMnfrDD3UbUAH0h1sJr11ZP43z9DAnjgDSPUlo8EuN9TzaQ6ps/kWuaZvvP9KqpQIF9U1gcfvA==
-releaseDate: '2026-10-02T11:33:48.511Z'
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-Windows.exe
+    sha512: aZ+87nKN4UYCiLyY5w8dL3qv/4U0GBNbesqoZnb/eWwcKhRIcR0qVDgiMG/1oktMQzdFHFei4Evij7nrryggWA==
+    size: 206444278
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-Windows-x64.exe
+    sha512: iaM57sVlvDtu7gK+mIhyyQwYymcb+/gaiOhgDo0nkCQoW56yclzusA4So7YBCgUWAJyx2m4KHeTa7bdnYNlNnw==
+    size: 107238821
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-Windows-arm64.exe
+    sha512: cs71lsxv9eKbixO3tn9UgykmGbmcBqd5Ele/5myVrtsmiKwAekSuKpr+n30y8j8bf/ud8RfEcL291Is0GhYX/w==
+    size: 99823988
+path: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-Windows.exe
+sha512: aZ+87nKN4UYCiLyY5w8dL3qv/4U0GBNbesqoZnb/eWwcKhRIcR0qVDgiMG/1oktMQzdFHFei4Evij7nrryggWA==
+releaseDate: '2026-10-06T10:53:32.012Z'

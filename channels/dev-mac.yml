@@ -1,17 +1,17 @@
-version: 1.39.0
+version: 1.40.0
 files:
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-macOS-x64.zip
-    sha512: hbbe7q6msVTGs8TYOgDr9IWtQ44fn+T3iTRvj2wKqT069H9RruFz/WeTE874gpFgl+YRMm165/dWHNxGhD9xkg==
-    size: 136580915
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-macOS-arm64.zip
-    sha512: bSF3Oev7/nalIM1qWPwODItlh/dIQouf0Une1Ml3t90OLflc4gHVmFiKsbcJ0Pb8gnZO+iWaGYMEz3XIgWb01A==
-    size: 133020488
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-macOS-x64.dmg
-    sha512: 68uTBa1cIP5DbajtNg2vCwvfGE6aToLgnSQBA9YEo6NUP2ufgBTD5U9l9SXFQfPK24X3tk1fm3EJDqx4qVliBg==
-    size: 137162369
-  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-macOS-arm64.dmg
-    sha512: Y5TfC4CLHZLpd6m/80ZTV6UcVuxmpDDRR1lG/HXYWVHtiRg3V562D4EG0178++3kdiqMGDbsGQE4owt+pfELSw==
-    size: 133652530
-path: https://github.com/anetrebskii/notula-releases/releases/download/v1.39.0/Notula-macOS-x64.zip
-sha512: hbbe7q6msVTGs8TYOgDr9IWtQ44fn+T3iTRvj2wKqT069H9RruFz/WeTE874gpFgl+YRMm165/dWHNxGhD9xkg==
-releaseDate: '2026-10-02T11:25:01.039Z'
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-macOS-x64.zip
+    sha512: +wka2bIAkn3fD8DAvL4GewO7NkE5gLLouiZpAZ3rxhiA7HJ3Tb7UUN3YEA92HvUu4VgCc4t15kstPdsclfS0HQ==
+    size: 136583354
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-macOS-arm64.zip
+    sha512: Y4oDULkrR6pWw70a1Zd8XRlhUzXw6LRo7amsGqseuv85Vw1kZnO2ye473vCuGF6Mok7/SKFhcd7xIaiht3ts2g==
+    size: 133022893
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-macOS-x64.dmg
+    sha512: 9ngc7pGxfOg32LsEZuNBkUMLxhek3FfckJqf5Yf/TmV4eTluIccA+/toPa3kFQqEcOEvCSbSZHCJE5XlSFsMaw==
+    size: 137176786
+  - url: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-macOS-arm64.dmg
+    sha512: 9BIAc/DNnEhKyvaxsMwkP+UKdAEb8xssJzES5WnMydanaJ37Y8stdTHtPA+YAC/Gx5YjGW2L4i8xE6ZE4ErViA==
+    size: 133649033
+path: https://github.com/anetrebskii/notula-releases/releases/download/v1.40.0/Notula-macOS-x64.zip
+sha512: +wka2bIAkn3fD8DAvL4GewO7NkE5gLLouiZpAZ3rxhiA7HJ3Tb7UUN3YEA92HvUu4VgCc4t15kstPdsclfS0HQ==
+releaseDate: '2026-10-06T10:39:02.319Z'
